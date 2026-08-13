@@ -1,0 +1,30 @@
+# Real-Time Sign Language Translator
+
+## Overview
+This project detects hand signs using a webcam and translates them into English text in real time.
+
+## Features
+- Live webcam detection
+- Hand landmark detection
+- AI sign classification
+- Displays translated text
+- Easy to expand
+
+## Technologies
+- Python
+- OpenCV
+- MediaPipe
+- TensorFlow
+- NumPy
+
+## Install
+
+pip install -r requirements.txt
+
+## Run
+
+python main.py
+
+## Test
+
+python testbench.py
